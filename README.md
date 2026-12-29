@@ -1,51 +1,62 @@
 
 <div align="center">
 
-# BitLivsi
+# Hey! I'm BitLivsi 👋
 
-### BUILD. CODE. CREATE.
+### Python Developer | Automation Enthusiast
 
-**Software Development | Python | C++ | Automation**
-
-<br>
-
-*Exploring ideas, writing code, and building things.*
+I like programming, solving problems and creating useful things with code.
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I'm an aspiring software developer interested in building software, solving algorithmic problems, and exploring new technologies.
+- I mainly work with Python and C++.
+- Interested in automation, software development and testing.
+- I enjoy solving algorithmic problems and learning new technologies.
+- I also have experience with web development and game development.
+- Always trying to improve my programming skills.
 
-- Main languages: Python and C++
-- Interested in software engineering and test automation
-- Exploring game development and programming projects
-- Always learning something new
+## Skills & Technologies
 
-## Tech Stack
+### Languages
+- **Python** - my main programming language.
+- **C++** - algorithms, problem solving and competitive programming.
+- **JavaScript** - basic knowledge and web development.
+- **HTML & CSS** - building web pages and working with layouts.
 
-**Languages**
+### Automation & Testing
+- **Python Automation** - writing scripts and automating tasks.
+- **Pytest** - writing and running automated tests.
+- **Test Automation** - working with automated testing and test logic.
+- **Debugging** - finding and fixing bugs in code.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+### Tools & Environment
+- **Git & GitHub** - version control and project management.
+- **Linux & Bash** - basic command line experience.
+- **VS Code** - my main code editor.
 
-**Tools & Technologies**
+## Other Interests
 
-![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- Algorithmic programming
+- Geometry and mathematics
+- Game development
+- Artificial Intelligence
+- Software engineering
 
-## Beyond Code
+## Currently Learning
 
-Interested in algorithms, geometry, game development, and technology.
+- Improving my Python skills.
+- Learning more about test automation.
+- Exploring new tools and technologies.
 
 ---
 
 <div align="center">
 
-**Thanks for visiting!**
+### Thanks for visiting my profile!
 
 [itch.io](https://livsik.itch.io/)
 
