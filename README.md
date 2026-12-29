@@ -34,8 +34,7 @@ I like programming, solving problems and creating useful things with code.
 - **Debugging** - finding and fixing bugs in code.
 
 ### Tools & Environment
-- **Git & GitHub** - version control and project management.
-- **Linux & Bash** - basic command line experience.
+- **GitHub** -  project management.
 - **VS Code** - my main code editor.
 
 ## Other Interests
