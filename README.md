@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey! I'm BitLivsi 👋
+# hi! I'm BitLivsi 🍀
 
 ### Python Developer | Automation Enthusiast
 
