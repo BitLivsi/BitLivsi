@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # hi! I'm BitLivsi 🍀
@@ -22,20 +21,20 @@ I like programming, solving problems and creating useful things with code.
 ## Skills & Technologies
 
 ### Languages
-- **Python** - my main programming language.
-- **C++** - algorithms, problem solving and competitive programming.
-- **JavaScript** - basic knowledge and web development.
-- **HTML & CSS** - building web pages and working with layouts.
+- Python - my main programming language.
+- C++ - algorithms, problem solving and competitive programming.
+- JavaScript - basic knowledge and web development.
+- HTML & CSS - building web pages and working with layouts.
 
 ### Automation & Testing
-- **Python Automation** - writing scripts and automating tasks.
-- **Pytest** - writing and running automated tests.
-- **Test Automation** - working with automated testing and test logic.
-- **Debugging** - finding and fixing bugs in code.
+- Python Automation - writing scripts and automating tasks.
+- Pytest - writing and running automated tests.
+- Test Automation - working with automated testing and test logic.
+- Debugging - finding and fixing bugs in code.
 
 ### Tools & Environment
-- **GitHub** -  project management.
-- **VS Code** - my main code editor.
+- GitHub -  project management.
+- VS Code - my main code editor.
 
 ## Other Interests
 
