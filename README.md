@@ -10,7 +10,7 @@
         <a href="https://www.linkedin.com/in/mykyta-lavronenko-09b41a43b/">LinkedIn</a>
       </td>
       <td valign="middle">
-        <img src="cat.png" width="160" alt="Spartan cat" />
+      <img src="cat.png" width="180" alt="Spartan cat" />
       </td>
     </tr>
   </table>
